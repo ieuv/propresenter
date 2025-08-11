@@ -1,0 +1,1 @@
+git protobuf==6.31.1
